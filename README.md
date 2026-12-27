@@ -1,6 +1,6 @@
 # Dino pour Commodore 64
 
-**[Télécharger dino.crt](https://github.com/labbej27/dino-c64/releases/latest/download/dino.crt)** · [English below](#dino-for-the-commodore-64)
+**[Jouer en ligne](https://labbej.eu/dino)** · **[Télécharger dino.crt](https://github.com/labbej27/dino-c64/releases/latest/download/dino.crt)** · [English below](#dino-for-the-commodore-64)
 
 Le petit dino qui court, en cartouche de 8 Ko pour Commodore 64. C'est l'adaptation du jeu
 [`dino_game`](https://github.com/fabio-d/minitel-native/tree/main/examples/dino_game) de
@@ -64,7 +64,7 @@ d'obstacles permis sont franchissables.
 
 # Dino for the Commodore 64
 
-**[Download dino.crt](https://github.com/labbej27/dino-c64/releases/latest/download/dino.crt)**
+**[Play online](https://labbej.eu/dino)** · **[Download dino.crt](https://github.com/labbej27/dino-c64/releases/latest/download/dino.crt)**
 
 The little running dino, as an 8 KB Commodore 64 cartridge. This is a port of
 [`dino_game`](https://github.com/fabio-d/minitel-native/tree/main/examples/dino_game) from
